@@ -1,12 +1,7 @@
-<div align="center">
-  <img width="128" height="128" alt="GitHub Icon" src="https://github.com/user-attachments/assets/3a73664a-c4ba-4728-a113-b3d1c1267ce5" />
+Welcome to the wiki! This page will explain everything that you need to know about Trinity Anti-Cheat.
 
-  Trinity Anti-Cheat
-  <hr>
-  
-  <img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/m/ryanoutcome20/Trinity-Anti-Cheat?style=for-the-badge&logoColor=blue&color=blue"> <a href="https://discord.gg/Brdm4tFG9K"> <img alt="Discord" src="https://img.shields.io/discord/1410210633302937622?style=for-the-badge&color=blue&labelColor=grey&label=Discord&logo=discord">
-  
-  <hr>
-</div>
+Trinity Anti-Cheat is an addon for Garry's Mod designed to prevent, detect, and punish cheaters. We detect and prevent a wide range of cheating software, including aimbots, wallhacks, and other miscellaneous features. The approach taken with Trinity is to focus on providing rich feature detection serverside while preventing Lua based cheats from executing clientside.
 
-Welcome to the Trinity-Anti-Cheat wiki!
+The sidebar, usually on the right side of the wiki, contains quick links and a table of contents for you to find what you're looking for.
+
+Report an issue, request support, or submit feature ideas: [here](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/issues).
