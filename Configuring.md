@@ -1,6 +1,6 @@
 # Introduction
 
-Configuring the serverside & clientside can be a pain depending on how you have set up your other addons, various issues can pop up due to addon selections (see the [known addon incompatibility list](./compatibility.md) file), including false positives, false negatives, and random Lua errors. This guide will hopefully assist you in configuring both the clientside & serverside components.
+Configuring the serverside & clientside can be a pain depending on how you have set up your other addons, various issues can pop up due to addon selections (see the [known addon incompatibility list](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Compatibility)), including false positives, false negatives, and random Lua errors. This guide will hopefully assist you in configuring both the clientside & serverside components.
 
 - [Serverside Guide](#serverside-guide)
     - [Interpolated Strings](#interpolated-strings)
