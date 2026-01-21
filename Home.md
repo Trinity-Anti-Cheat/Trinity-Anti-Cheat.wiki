@@ -4,4 +4,6 @@ Trinity Anti-Cheat is an addon for Garry's Mod designed to prevent, detect, and 
 
 The sidebar, usually on the right side of the wiki, contains quick links and a table of contents for you to find what you're looking for.
 
+Check out the getting started page: [here](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Getting-Started).
+
 Report an issue, request support, or submit feature ideas: [here](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/issues).
