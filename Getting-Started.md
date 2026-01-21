@@ -13,5 +13,5 @@ Configuration is also simple but can be challenging depending on how deep you'd 
 * Navigate to the directory `Trinity-Anti-Cheat\lua\tac\config\`.
 * Choose to either configure the clientside (`clientside.lua`) or serverside (`serverside.lua`).
 
-You should follow the tips inside of the configuration files and consult the extensive [configuration documentation](./docs/user/configuring.md) during configuration.
+You should follow the tips inside of the configuration files and consult the extensive [configuration documentation](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/blob/main/docs/user/configuring.md) during configuration.
 
