@@ -28,7 +28,7 @@ If you can confirm one of the following, it is likely you are dealing with an ad
 - Broken on specific action (F4 menu, running command, etc)
 - Errors from (or in the stack tree of) an addon
 
-These are not guarantees of addon incompatibility - most of these can be caused by detours or similar strange addon behavior. See the [known addon incompatibility list](./compatibility.md) for known addon bugs (**before you submit a new issue**), submit new ones through an issue on [GitHub](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/issues).
+These are not guarantees of addon incompatibility - most of these can be caused by detours or similar strange addon behavior. See the [known addon incompatibility list](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Compatibility) for known addon bugs (**before you submit a new issue**), submit new ones through an issue on [GitHub](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/issues).
 
 ## Game Updates
 
