@@ -1,0 +1,6 @@
+## [Home](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki)
+* [Getting Started](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Getting-Started)
+* [FAQ](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/FAQ)
+* [Compatibility](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Compatibility)
+* [Configuring](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Configuring)
+* [Troubleshooting](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Troubleshooting)
