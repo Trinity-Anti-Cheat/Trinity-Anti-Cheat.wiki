@@ -4,3 +4,4 @@
 * [Compatibility](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Compatibility)
 * [Configuring](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Configuring)
 * [Troubleshooting](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Troubleshooting)
+* [Recommended ConVars](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Recommended-ConVars)
