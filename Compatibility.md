@@ -108,5 +108,5 @@ This list is subject to change! It is not exhaustive!
 [Archive](https://archive.org/details/chronon-anti-cheat)
 
 - Incompatible with the serverside anti-cheat components
-    - Issue: Trinity causes issues with the ""AI"" (so does existing, don't blame us for that).
+    - Issue: Trinity causes issues with the ""AI"" (so does existing, don't blame us for that). You'll see a lot of issues when manipulating view angles (both serverside and clientside), things like interpolated view angles, etc, etc.
     - Fix: Don't use Chronon - its bad and overpriced.
