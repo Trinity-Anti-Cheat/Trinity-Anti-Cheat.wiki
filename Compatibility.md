@@ -33,7 +33,7 @@ This list is subject to change! It is not exhaustive!
 
 - Incompatible with the Angles check serverside
     - Issue: Some weapons in this pack apply linear viewpunch which over extends the games default angle limit in pitch, very rare though.
-    - Fix: Either use Accurate Angles, blacklist these SWEPs in the central flag config, use high flag based banning, or raise the pitch (X) angle limit to above 120.
+    - Fix: Either blacklist these SWEPs in the central flag config, use high flag based banning, or raise the pitch (X) angle limit to above 120.
 
 ## Modern Warfare Base & SWEPs
 
@@ -44,7 +44,7 @@ This list is subject to change! It is not exhaustive!
 
 - Incompatible with the Angles check serverside
     - Issue: Very rarely will exceed the maximum pitch of the view angle check during recoil.
-    - Fix: Either use Accurate Angles, blacklist these SWEPs in the central flag config, use high flag based banning, or raise the pitch (X) angle limit to above 120.
+    - Fix: Either blacklist these SWEPs in the central flag config, use high flag based banning, or raise the pitch (X) angle limit to above 120.
 
 - Incompatible with the ESP Breaker clientside
     - Issue: Breaks scopes due to render target collision.
@@ -59,7 +59,7 @@ This list is subject to change! It is not exhaustive!
 
 - Incompatible with the Angles check serverside
     - Issue: Regularly goes above normal angle limits during recoil.
-    - Fix: Either use Accurate Angles, blacklist these SWEPs in the central flag config, or raise the pitch (X) angle limit to above 120.
+    - Fix: Either blacklist these SWEPs in the central flag config, or raise the pitch (X) angle limit to above 120.
 
 ## ARC9
 
