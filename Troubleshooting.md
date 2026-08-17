@@ -6,7 +6,7 @@ If you're having issues with **Trinity**, it is likely to be caused by one of th
 2. [Addon Incompatibility](#addon-incompatibility)
 3. [Game Updates](#game-updates)
 
-This guide will help you in deciding which one of these has occurred and hopefully will give you some insight into how to fix the issues. As always, if you still cannot figure it out on your own, we'd be happy to help if you would submit an issue on [GitHub](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/issues).
+This guide will help you in deciding which one of these has occurred and hopefully will give you some insight into how to fix the issues. As always, if you still cannot figure it out on your own, we'd be happy to help if you would submit an issue on [GitHub](https://github.com/Trinity-Anti-Cheat/Trinity-Anti-Cheat/issues).
 
 ## Gamemode Incompatibility
 
@@ -28,10 +28,10 @@ If you can confirm one of the following, it is likely you are dealing with an ad
 - Broken on specific action (F4 menu, running command, etc)
 - Errors from (or in the stack tree of) an addon
 
-These are not guarantees of addon incompatibility - most of these can be caused by detours or similar strange addon behavior. See the [known addon incompatibility list](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Compatibility) for known addon bugs (**before you submit a new issue**), submit new ones through an issue on [GitHub](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/issues).
+These are not guarantees of addon incompatibility - most of these can be caused by detours or similar strange addon behavior. See the [known addon incompatibility list](https://github.com/Trinity-Anti-Cheat/Trinity-Anti-Cheat/wiki/Compatibility) for known addon bugs (**before you submit a new issue**), submit new ones through an issue on [GitHub](https://github.com/Trinity-Anti-Cheat/Trinity-Anti-Cheat/issues).
 
 ## Game Updates
 
 Ah yes, the bane of any competent developer's existence on this game. Rubat ([the only active Garry's Mod developer](https://facepunch.com/team)) generally has a pretty good grasp on how to break things people enjoy. 
 
-We cannot predict the future, and if you cannot fix a bug on your own by tweaking settings (especially if the game just updated or shadow updated), then submit an issue on [GitHub](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/issues). If the bug is reproducible, expect it to be fixed within hours.
+We cannot predict the future, and if you cannot fix a bug on your own by tweaking settings (especially if the game just updated or shadow updated), then submit an issue on [GitHub](https://github.com/Trinity-Anti-Cheat/Trinity-Anti-Cheat/issues). If the bug is reproducible, expect it to be fixed within hours.
