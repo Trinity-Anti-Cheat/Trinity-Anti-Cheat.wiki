@@ -1,6 +1,6 @@
 # Introduction
 
-Configuring the serverside & clientside can be a pain depending on how you have set up your other addons, various issues can pop up due to addon selections (see the [known addon incompatibility list](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/wiki/Compatibility)), including false positives, false negatives, and random Lua errors. This guide will hopefully assist you in configuring both the clientside & serverside components.
+Configuring the serverside & clientside can be a pain depending on how you have set up your other addons, various issues can pop up due to addon selections (see the [known addon incompatibility list](https://github.com/Trinity-Anti-Cheat/Trinity-Anti-Cheat/wiki/Compatibility)), including false positives, false negatives, and random Lua errors. This guide will hopefully assist you in configuring both the clientside & serverside components.
 
 - [Serverside Guide](#serverside-guide)
     - [Interpolated Strings](#interpolated-strings)
@@ -52,7 +52,7 @@ These strings are format strings used by various systems to allow you to add uni
 nullptr* [76561199623856937] was logged for "Bad Module [exists; name: proxi] [CL]" (Binaries)! P:-1311.389282 -224.098999 114.052940 A:4.784 -153.864 0.000 [dbg]
 ```
 
-The debug message is applied with TAC.Debug being enabled, see this [GitHub](https://github.com/ryanoutcome20/Trinity-Anti-Cheat-Debug-Stub).
+The debug message is applied with TAC.Debug being enabled, see this [GitHub](https://github.com/Trinity-Anti-Cheat/Trinity-Anti-Cheat-Debug-Stub).
 
 ### Flags / Punishment Stubs
 
@@ -165,6 +165,6 @@ Most of the info you need on what each config section does is in the config file
 
 The clientside uses a "batch" system to transfer its information to the serverside. It does this to avoid the 64 KB size limitation that Source Engine single network channels suffer from. See the warning on [this page](https://wiki.facepunch.com/gmod/net.SendToServer).
 
-Yes, we do use [Atlas](https://github.com/ryanoutcome20/Atlas) and [SFS](https://github.com/Srlion/sfs/tree/master) to prevent size issues as much as possible, but the practical size limitation of transfer is roughly 32 KBs, and we have to transfer loads of function information to the server for security purposes.
+Yes, we do use [Atlas](https://github.com/Trinity-Anti-Cheat/Atlas) and [SFS](https://github.com/Srlion/sfs/tree/master) to prevent size issues as much as possible, but the practical size limitation of transfer is roughly 32 KBs, and we have to transfer loads of function information to the server for security purposes.
 
 "Process Time" is the time between each process of the batches. "Batch" is the total size of a single batch (do not exceed 32 KB; in a sustained constant transfer rate, it'll eventually overload the net channel, and the game engine will time you out).
