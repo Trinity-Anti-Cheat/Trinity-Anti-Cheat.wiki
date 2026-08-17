@@ -1,6 +1,6 @@
 # Introduction
 
-These are some commonly asked questions, if your question isn't here then you can ask on the [issues](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/issues) page of the GitHub or the [Discord](https://discord.gg/Brdm4tFG9K).
+These are some commonly asked questions, if your question isn't here then you can ask on the [issues](https://github.com/Trinity-Anti-Cheat/Trinity-Anti-Cheat/issues) page of the GitHub or the [Discord](https://discord.gg/Brdm4tFG9K).
 
 ## Table Of Contents
 * [Why is "x" cheat not detected by Trinity?](#why-is-x-cheat-not-detected-by-trinity)
@@ -31,4 +31,4 @@ We shouldn't have any issues with hosts, even those that modify the server with 
 
 ## I would like to contribute, how?
 
-Read the [contributing](https://github.com/ryanoutcome20/Trinity-Anti-Cheat/blob/main/CONTRIBUTING.md) documentation.
+Read the [contributing](https://github.com/Trinity-Anti-Cheat/Trinity-Anti-Cheat/blob/main/CONTRIBUTING.md) documentation.
